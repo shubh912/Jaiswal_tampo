@@ -1,0 +1,6 @@
+# Jaiswal Tempo Service — Ayodhya, Uttar Pradesh
+User-agent: *
+Allow: /
+Disallow: /owner
+
+Sitemap: https://o3ir1l.vercel.app/sitemap.xml
